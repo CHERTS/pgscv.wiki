@@ -58,7 +58,7 @@ Some of PostgreSQL collectors have specific requirements such as PostgreSQL vers
 ### Patroni collectors
 | Collector | Datasource | Description |
 | --- | --- | --- |
-| patroni/common | `/patroni`, `/history` | common operational information
+| patroni/common | `/patroni`, `/history`, `/config` | common operational information
 
 ### Miscellaneous collectors
 | Collector | Datasource | Description |
