@@ -20,8 +20,10 @@ YAML settings:
 
 
 - **services**: dictionary of services to which pgSCV should connect and monitor. Environment variable: see [here](#configuring-connection-settings-using-environment-variables) for details. **If the setting is not specified, the pgSCV service will terminate.** See [example](#yaml-configuration-file-example) for details.
-    - **service_type**: type of the service, must be one of `postgres`, `pgbouncer`.
-    - **conninfo**: connection string or DSN for connecting to service.
+    - **service_type**: type of the service, must be one of `postgres`, `pgbouncer`, 'patroni'.
+    - **conninfo**: connection string or DSN for connecting to service (only for service_type `postgres`, `pgbouncer`).
+    - **baseurl**: base connection URI used for connecting to Patroni services (only for service_type `patroni`).
+
 
 - **defaults**: default requisites for connecting to auto-discovered services (no environment variables supported). **This setting is marked as deprecated and will be removed in future releases. Please don't use it!**:
     - **postgres_dbname**: database name for connecting to services which are identified as Postgres. Default value: "postgres".
@@ -80,6 +82,15 @@ services:
   "pgbouncer:6432": 
     service_type: "pgbouncer"
     conninfo: "postgres://pgbouncer:password@127.0.0.1:6432/pgbouncer"
+  "patroni1":
+    service_type: "patroni"
+    baseurl: "http://localhost:8008"
+  "patroni2":
+    service_type: "patroni"
+    baseurl: "http://localhost:8009"
+  "patroni3":
+    service_type: "patroni"
+    baseurl: "http://localhost:8010"
 databases: "^(a-z_)+_prod$"
 collectors:
   postgres/custom:
@@ -122,6 +133,8 @@ It is possible to use expanded syntax and specify more than one connection strin
 - `DATABASE_DSN_<SERVICE_ID>`
 - `PGBOUNCER_DSN<SERVICE_ID>`
 - `PGBOUNCER_DSN_<SERVICE_ID>`
+- `PATRONI_URL<SERVICE_ID>`
+- `PATRONI_URL_<SERVICE_ID>`
 
 Where `<SERVICE_ID>` is alpha-numeric value used as value for `service_id` label of exposed metrics.
 
@@ -140,5 +153,9 @@ $ POSTGRES_DSN="postgresql://pgscv:secretpassword@example.org:5432/postgres" pgs
 
 $ PGBOUNCER_DSN="postgresql://pgscv:secretpassword@example.org:6432/pgbouncer" pgscv
 
+$ PATRONI_URL="http://localhost:8008" pgscv
+
 $ POSTGRES_DSN_SRV1="postgresql://pgscv:secretpassword@example1.org:5432/postgres" POSTGRES_DSN_SRV2="postgresql://pgscv:secretpassword@example2.org:5432/postgres" pgscv
+
+$ PATRONI_URL_patroni1="http://localhost:8008" PATRONI_URL_patroni2="http://localhost:8009" pgscv
 ```
