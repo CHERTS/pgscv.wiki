@@ -24,6 +24,8 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 
 - [Pgbouncer](#pgbouncer)
 
+- [Patroni](#patroni)
+
 - System:
     - [CPU](#cpu)
     - [Disk](#disk)
@@ -32,6 +34,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
     - [Memory](#memory)
     - [Networking](#networking)
     - [System](#system)
+
 
 ---
 
@@ -172,6 +175,37 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `pgbouncer_queries_total` Total number of SQL queries processed, for each database.
 - `pgbouncer_bytes_total` Total volume of network traffic processed by pgbouncer in each direction, in bytes.
 - `pgbouncer_spent_seconds_total` Total number of time spent by pgbouncer when connected to PostgreSQL executing queries or processing transactions, in seconds.
+
+---
+
+#### Patroni
+- `patroni_cluster_unlocked` Value is 1 if the cluster is unlocked, 0 if locked.
+- `patroni_dcs_last_seen` Epoch timestamp when DCS was last contacted successfully by Patroni.
+- `patroni_failsafe_mode_is_active` Value is 1 if failsafe mode is active, 0 if inactive.
+- `patroni_is_paused` Value is 1 if auto failover is disabled, 0 otherwise.
+- `patroni_last_timeline_change_seconds` Epoch seconds since latest timeline switched.
+- `patroni_loop_wait` Current loop_wait setting of the Patroni configuration.
+- `patroni_master` Value is 1 if this node is the leader, 0 otherwise.
+- `patroni_maximum_lag_on_failover` Current maximum_lag_on_failover setting of the Patroni configuration.
+- `patroni_node_name` Node name.
+- `patroni_pending_restart` Value is 1 if the node needs a restart, 0 otherwise.
+- `patroni_postgres_in_archive_recovery` Value is 1 if Postgres is replicating from archive, 0 otherwise.
+- `patroni_postgres_running` Value is 1 if Postgres is running, 0 otherwise.
+- `patroni_postgres_server_version` Version of Postgres (if running), 0 otherwise.
+- `patroni_postgres_streaming` Value is 1 if Postgres is streaming, 0 otherwise.
+- `patroni_postgres_timeline` Postgres timeline of this node (if running), 0 otherwise.
+- `patroni_postmaster_start_time` Epoch seconds since Postgres started.
+- `patroni_replica` Value is 1 if this node is a replica, 0 otherwise.
+- `patroni_retry_timeout` Current retry_timeout setting of the Patroni configuration.
+- `patroni_standby_leader` Value is 1 if this node is the standby_leader, 0 otherwise.
+- `patroni_ttl` Current ttl setting of the Patroni configuration.
+- `patroni_up` State of Patroni service: 1 is up, 0 otherwise.
+- `patroni_version` Numeric representation of Patroni version.
+- `patroni_xlog_location` Current location of the Postgres transaction log, 0 if this node is a replica.
+- `patroni_xlog_paused` Value is 1 if the replaying of Postgres transaction log is paused, 0 otherwise.
+- `patroni_xlog_received_location` Current location of the received Postgres transaction log, 0 if this node is the leader.
+- `patroni_xlog_replayed_location` Current location of the replayed Postgres transaction log, 0 if this node is the leader.
+- `patroni_xlog_replayed_timestamp` Current timestamp of the replayed Postgres transaction log, 0 if null.
 
 ---
 
