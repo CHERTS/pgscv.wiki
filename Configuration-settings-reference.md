@@ -1,7 +1,7 @@
 ### Configuration settings reference.
 
 pgSCV configuration settings can be defined using YAML configuration file or environment variables.
-- Location of the configuration file could be specified at startup using `--config-file` option. It is recommended to store configuration in `/etc/pgscv.yaml`. When configuration file is specified, all environment variables are ignored, even if corresponding settings are not specified in config file.
+- Location of the configuration file could be specified at startup using `--config-file` option. It is recommended to store configuration in `/etc/pgscv.yaml`. Since version 0.8.2, merging settings from environment variables and the configuration file is supported. Settings from environment variables take precedence.
 - When configuration file is not specified, pgSCV is looking for configuration settings in environment variables PGSCV_CONFIG_FILE.
 - If no environment variables found, pgSCV runs with default settings.
 
