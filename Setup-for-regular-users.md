@@ -18,8 +18,6 @@ Make sure PostgreSQL service should be installed and running. The `ps` command s
 ```
 ps f -u postgres 
     PID TTY      STAT   TIME COMMAND
- 460081 pts/1    S      0:00 -bash
- 460089 pts/1    R+     0:00  \_ ps f -u postgres
  460026 ?        Ss     0:00 /usr/lib/postgresql/16/bin/postgres -D /var/lib/postgresql/16/main -c config_file=/etc/postgresql/16/main/postgresql.conf
  460027 ?        Ss     0:00  \_ postgres: 16/main: checkpointer 
  460028 ?        Ss     0:00  \_ postgres: 16/main: background writer 
