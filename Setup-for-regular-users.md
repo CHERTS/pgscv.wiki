@@ -121,9 +121,11 @@ chown postgres:postgres /etc/pgscv.yaml
 chmod 640 /etc/pgscv.yaml
 ```
 
-Create a default environment file for systemd service `/etc/default/pgscv` with the following content:
+Create a default environment file for systemd service `/etc/default/pgscv`:
 ```
+cat << EOF > /etc/default/pgscv
 ARGS='--config-file=/etc/pgscv.yaml'
+EOF
 ```
 
 Create a unit file for systemd service `/etc/systemd/system/pgscv.service` with the following content:
