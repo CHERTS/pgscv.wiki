@@ -115,6 +115,12 @@ services:
 EOF
 ```
 
+Change config file owner and set permitions:
+```
+chown postgres:postgres /etc/pgscv.yaml
+chmod 640 /etc/pgscv.yaml
+```
+
 Create a default environment file for systemd service `/etc/default/pgscv` with the following content:
 ```
 ARGS='--config-file=/etc/pgscv.yaml'
@@ -122,6 +128,7 @@ ARGS='--config-file=/etc/pgscv.yaml'
 
 Create a unit file for systemd service `/etc/systemd/system/pgscv.service` with the following content:
 ```
+cat << EOF > /etc/systemd/system/pgscv.service
 [Unit]
 Description=pgSCV - PostgreSQL ecosystem metrics collector
 Documentation=https://github.com/cherts/pgscv
@@ -134,7 +141,7 @@ User=postgres
 Group=postgres
 EnvironmentFile=-/etc/default/pgscv
 # Start the agent process
-ExecStart=/usr/sbin/pgscv $ARGS
+ExecStart=/usr/sbin/pgscv \$ARGS
 # Kill all processes in the cgroup
 KillMode=control-group
 # Wait reasonable amount of time for agent up/down
@@ -147,6 +154,7 @@ OOMScoreAdjust=1000
 
 [Install]
 WantedBy=multi-user.target
+EOF
 ```
 
 Reload systemd and start pgSCV service.
