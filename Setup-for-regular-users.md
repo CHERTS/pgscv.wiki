@@ -168,11 +168,17 @@ systemctl enable pgscv --now
 Check pgSCV status using `journalctl`. There should be no errors.
 ```
 journalctl -fu pgscv
-Feb 08 11:48:23 pgscv-test systemd[1]: Started pgSCV - PostgreSQL ecosystem metrics collector.
-Feb 08 11:48:23 pgscv-test pgscv[57304]: {"level":"info","service":"pgscv","time":"2024-02-08T11:48:23Z","message":"read configuration from /etc/pgscv.yaml"}
-Feb 08 11:48:23 pgscv-test pgscv[57304]: {"level":"info","service":"pgscv","time":"2024-02-08T11:48:23Z","message":"no-track disabled, for details check the documentation about 'no_track_mode' option."}
-Feb 08 11:48:23 pgscv-test pgscv[57304]: {"level":"info","service":"pgscv","time":"2024-02-08T11:48:23Z","message":"registered new service [system:0]"}
-Feb 08 11:48:23 pgscv-test pgscv[57304]: {"level":"info","service":"pgscv","time":"2024-02-08T11:48:23Z","message":"registered new service [postgres:5432]"}
+
+Jun 28 11:30:00 ruvds-srv01.programs74.ru systemd[1]: Started pgSCV - PostgreSQL ecosystem metrics collector.
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"info","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"starting pgscv v0.8.4 0d450be0e02745e51a6dcae104b52754d8adcd77-HEAD"}
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"info","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"reading file information /etc/pgscv.yaml"}
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"info","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"read configuration from /etc/pgscv.yaml"}
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"info","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"read configuration from environment"}
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"info","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"no-track disabled, for details check the documentation about 'no_track_mode' option."}
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"info","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"registered new service [system:0]"}
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"warn","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"postgres://pgscv:SUPERSECRETPASSWORD@127.0.0.1:5432/postgres: failed to connect to `host=127.0.0.1 user=pgscv database=postgres`: failed SASL auth (FATAL: password authentication failed for user \"pgscv\" (SQLSTATE 28P01)), skip"}
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"warn","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"postgres://pgscv:SUPERSECRETPASSWORD@127.0.0.1:6432/pgbouncer: failed to connect to `host=127.0.0.1 user=pgscv database=pgbouncer`: dial error (dial tcp 127.0.0.1:6432: connect: connection refused), skip"}
+Jun 28 11:30:00 ruvds-srv01.programs74.ru pgscv[460716]: {"level":"info","service":"pgscv","time":"2024-06-28T11:30:00+03:00","message":"listen on http://127.0.0.1:9890"}
 Feb 08 11:48:23 pgscv-test pgscv[57304]: {"level":"info","service":"pgscv","time":"2024-02-08T11:48:23Z","message":"registered new service [pgbouncer:6432]"}
 Feb 08 11:48:23 pgscv-test pgscv[57304]: {"level":"info","service":"pgscv","time":"2024-02-08T11:48:23Z","message":"listen on http://127.0.0.1:9890"}
 ```
