@@ -184,11 +184,11 @@ Jun 28 11:59:27 srv-01.myorg.local pgscv[462383]: {"level":"info","service":"pgs
 Connect to pgSCV using `curl` and ask metrics, there should be non-zero counts.
 ```
 curl -s http://127.0.0.1:9890/metrics | grep -c ^postgres
-474
+502
 curl -s http://127.0.0.1:9890/metrics | grep -c ^pgbouncer
-104
+124
 curl -s http://127.0.0.1:9890/metrics | grep -c ^node
-340
+331
 curl -s http://127.0.0.1:9890/metrics | grep -c ^go
 33
 ```
