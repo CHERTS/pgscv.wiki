@@ -18,13 +18,14 @@ Make sure PostgreSQL service should be installed and running. The `ps` command s
 ```
 ps f -u postgres 
     PID TTY      STAT   TIME COMMAND
-  56815 ?        Ss     0:00 /usr/lib/postgresql/14/bin/postgres -D /var/lib/postgresql/14/main -c config_file=/etc/postgresql/14/main/postgresql.conf
-  56817 ?        Ss     0:00  \_ postgres: 14/main: checkpointer 
-  56818 ?        Ss     0:00  \_ postgres: 14/main: background writer 
-  56819 ?        Ss     0:00  \_ postgres: 14/main: walwriter 
-  56820 ?        Ss     0:00  \_ postgres: 14/main: autovacuum launcher 
-  56821 ?        Ss     0:00  \_ postgres: 14/main: stats collector 
-  56822 ?        Ss     0:00  \_ postgres: 14/main: logical replication launcher
+ 460081 pts/1    S      0:00 -bash
+ 460089 pts/1    R+     0:00  \_ ps f -u postgres
+ 460026 ?        Ss     0:00 /usr/lib/postgresql/16/bin/postgres -D /var/lib/postgresql/16/main -c config_file=/etc/postgresql/16/main/postgresql.conf
+ 460027 ?        Ss     0:00  \_ postgres: 16/main: checkpointer 
+ 460028 ?        Ss     0:00  \_ postgres: 16/main: background writer 
+ 460030 ?        Ss     0:00  \_ postgres: 16/main: walwriter 
+ 460031 ?        Ss     0:00  \_ postgres: 16/main: autovacuum launcher 
+ 460032 ?        Ss     0:00  \_ postgres: 16/main: logical replication launcher
 ```
 
 Connect to Postgres and create database user for pgSCV. This could be unprivileged user with special server roles which allow pgSCV read statistics and traverse directories and files.
