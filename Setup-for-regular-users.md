@@ -104,6 +104,7 @@ Tag `postgres:5432` is considered as unique ID and will be attached as the `serv
 Create pgSCV default configuration in `/etc/pgscv.yaml` with the credentials created in previous steps.
 
 ```
+cat << EOF > /etc/pgscv.yaml
 services:
   "postgres:5432":
     service_type: "postgres"
@@ -111,6 +112,7 @@ services:
   "pgbouncer:6432": 
     service_type: "pgbouncer"
     conninfo: "postgres://pgscv:SUPERSECRETPASSWORD@127.0.0.1:6432/pgbouncer"
+EOF
 ```
 
 Create a default environment file for systemd service `/etc/default/pgscv` with the following content:
