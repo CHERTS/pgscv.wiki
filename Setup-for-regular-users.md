@@ -82,9 +82,9 @@ In this example we connect to Pgbouncer built-in database and ask its version.
 
 ### Install pgSCV
 
-Download the `deb` package and install it using `dpkg` utility. In this tutorial, v0.8.0 is used, check out the latest version in [releases](https://github.com/cherts/pgscv/releases) page.
+Download the `tar.gz` archive and install it. In this tutorial, v0.8.6 is used, check out the latest version in [releases](https://github.com/cherts/pgscv/releases) page.
 ```
-curl -s -L https://github.com/cherts/pgscv/releases/download/v0.8.5/pgscv_0.8.5_linux_amd64.tar.gz -o - | tar xzf - -C /usr/sbin pgscv
+curl -s -L https://github.com/cherts/pgscv/releases/download/v0.8.6/pgscv_0.8.6_linux_amd64.tar.gz -o - | tar xzf - -C /usr/sbin pgscv
 ```
 
 ### Base configuring pgSCV
