@@ -198,6 +198,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `patroni_replica` Value is 1 if this node is a replica, 0 otherwise.
 - `patroni_retry_timeout` Current retry_timeout setting of the Patroni configuration.
 - `patroni_standby_leader` Value is 1 if this node is the standby_leader, 0 otherwise.
+- `patroni_sync_standby` Value is 1 if synchronous mode is active, 0 if inactive.
 - `patroni_ttl` Current ttl setting of the Patroni configuration.
 - `patroni_up` State of Patroni service: 1 is up, 0 otherwise.
 - `patroni_version` Numeric representation of Patroni version.
