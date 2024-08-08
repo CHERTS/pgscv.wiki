@@ -18,6 +18,11 @@ YAML settings:
 
 - **no_track_mode**: controls tracking of sensitive information, such as query texts. Environment variable: `PGSCV_NO_TRACK_MODE`. Default value: false (disabled).
 
+- **collect_top_query**: collect only TOP k queries in postgres/statements collector. Environment variable: `PGSCV_COLLECT_TOP_QUERY`. Default disabled. Since version 0.9.0
+
+- **collect_top_table**: collect only statistics for TOP k tables in postgres/tables collector. Environment variable: `PGSCV_COLLECT_TOP_TABLE`. Default disabled. Since version 0.9.0
+
+- **collect_top_index**: collect only statistics for the TOP k indexes in the postgres/indexes collector. Environment variable: `PGSCV_COLLECT_TOP_INDEX`. Default disabled. Since version 0.9.0
 
 - **services**: dictionary of services to which pgSCV should connect and monitor. Environment variable: see [here](#configuring-connection-settings-using-environment-variables) for details. **If the setting is not specified, the pgSCV service will terminate.** See [example](#yaml-configuration-file-example) for details.
     - **service_type**: type of the service, must be one of `postgres`, `pgbouncer`, 'patroni'.
@@ -75,6 +80,9 @@ authentication:
   keyfile: /etc/ssl/private/ssl-cert-snakeoil.key
   certfile: /etc/ssl/certs/ssl-cert-snakeoil.pem
 no_track_mode: false
+#collect_top_query: 10
+#collect_top_table: 10
+#collect_top_index: 10
 services:
   "postgres:5432":
     service_type: "postgres"
