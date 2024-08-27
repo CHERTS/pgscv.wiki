@@ -25,7 +25,7 @@ YAML settings:
 - **collect_top_index**: collect only statistics for the TOP k indexes in the postgres/indexes collector. Environment variable: `PGSCV_COLLECT_TOP_INDEX`. Default disabled. Since version 0.9.0
 
 - **services**: dictionary of services to which pgSCV should connect and monitor. Environment variable: see [here](#configuring-connection-settings-using-environment-variables) for details. **If the setting is not specified, the pgSCV service will terminate.** See [example](#yaml-configuration-file-example) for details.
-    - **service_type**: type of the service, must be one of `postgres`, `pgbouncer`, 'patroni'.
+    - **service_type**: type of the service, must be one of `postgres`, `pgbouncer`, `patroni`.
     - **conninfo**: connection string or DSN for connecting to service (only for service_type `postgres`, `pgbouncer`).
     - **baseurl**: base connection URI used for connecting to Patroni services (only for service_type `patroni`).
 
