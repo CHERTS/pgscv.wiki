@@ -24,7 +24,7 @@ YAML settings:
 
 - **collect_top_index**: collect only statistics for the TOP k indexes in the postgres/indexes collector. Environment variable: `PGSCV_COLLECT_TOP_INDEX`. Default disabled. Since version 0.9.0
 
-- **skip_conn_error_mode**: skipping connection errors and creating a service instance. Environment variable: `PGSCV_SKIP_CONN_ERROR_MODE`. Default false. Since version 0.9.3
+- **skip_conn_error_mode**: skip database connection errors when creating a monitoring service instance. Environment variable: `PGSCV_SKIP_CONN_ERROR_MODE`. Default false. Since version 0.9.3
 
 - **services**: dictionary of services to which pgSCV should connect and monitor. Environment variable: see [here](#configuring-connection-settings-using-environment-variables) for details. **If the setting is not specified, the pgSCV service will terminate.** See [example](#yaml-configuration-file-example) for details.
     - **service_type**: type of the service, must be one of `postgres`, `pgbouncer`, `patroni`.
