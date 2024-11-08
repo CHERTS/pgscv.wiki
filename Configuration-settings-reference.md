@@ -85,6 +85,7 @@ no_track_mode: false
 #collect_top_query: 10
 #collect_top_table: 10
 #collect_top_index: 10
+skip_conn_error_mode: false
 services:
   "postgres:5432":
     service_type: "postgres"
