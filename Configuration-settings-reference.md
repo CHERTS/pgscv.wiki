@@ -87,12 +87,15 @@ no_track_mode: false
 #collect_top_index: 10
 skip_conn_error_mode: false
 services:
-  "postgres_1:5432":
+  "postgres1:5432":
     service_type: "postgres"
     conninfo: "postgres://postgres:password@127.0.0.1:5432/postgres"
-  "postgres_2:5433":
+  "postgres2:5433":
     service_type: "postgres"
     conninfo: "postgres://postgres:password@127.0.0.1:5433/postgres"
+  "postgres3:5434":
+    service_type: "postgres"
+    conninfo: "postgres://postgres:password@127.0.0.1:5434/postgres"
   "pgbouncer:6432": 
     service_type: "pgbouncer"
     conninfo: "postgres://pgbouncer:password@127.0.0.1:6432/pgbouncer"
