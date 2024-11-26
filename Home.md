@@ -2,7 +2,7 @@
 
 This wiki is a collection of guides, tutorials, and other documents related to pgSCV.
 
-Effective version: [v0.9.5](https://github.com/cherts/pgscv/releases/tag/0.9.5)
+Effective version: [v0.9.6](https://github.com/cherts/pgscv/releases/tag/0.9.6)
 
 #### Introduction
 - [Getting started](https://github.com/cherts/pgscv/wiki/Getting-started)
