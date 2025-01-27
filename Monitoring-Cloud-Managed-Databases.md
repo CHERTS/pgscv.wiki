@@ -47,7 +47,7 @@ discovery:
 
 - **password_from_env**: specifies the PostgreSQL password via the environment variable (DB_PASSWORD);
 
-- **refresh_interval**: specifies the interval for refreshing the cluster list information (in seconds);
+- **refresh_interval**: specifies the interval for refreshing the cluster list information (in minutes);
 
 - **clusters**: cluster discovery parameters:
     - **name**: regular expression to find clusters by name;
