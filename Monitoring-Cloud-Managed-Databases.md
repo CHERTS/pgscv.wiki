@@ -5,7 +5,7 @@ Currently supported Cloud:
 
 ### Yandex Managed Service for PostgreSQL
 
-To automatically detect Yandex Managed Service for PostgreSQL clusters, you need to create a service account and [create an authorized key](https://yandex.cloud/docs/iam/operations/authorized-key/create) in json format, save it to a file, for example `/etc/pgscv_yandex.json`:
+To automatically detect Yandex Managed Service for PostgreSQL clusters, you need to [create a service account](https://yandex.cloud/docs/iam/operations/sa/create) and [create an authorized key](https://yandex.cloud/docs/iam/operations/authorized-key/create) in json format, save it to a file, for example `/etc/pgscv_yandex.json`:
 ```
 {
   "id": "XXXXXXXX",
