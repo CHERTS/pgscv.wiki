@@ -92,6 +92,9 @@ no_track_mode: false
 #collect_top_table: 10
 #collect_top_index: 10
 skip_conn_error_mode: false
+#url_prefix: "example.com"
+#conn_timeout: 3
+#throttling_interval: 25
 services:
   "postgres1:5432":
     service_type: "postgres"
