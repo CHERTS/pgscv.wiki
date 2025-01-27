@@ -8,12 +8,15 @@ Currently supported Cloud:
 To automatically detect Yandex Managed Service for PostgreSQL clusters, you need to [create a service account](https://yandex.cloud/docs/iam/operations/sa/create) and [create an authorized key](https://yandex.cloud/docs/iam/operations/authorized-key/create) in json format, save it to a file, for example `/etc/pgscv_yandex.json`:
 ```
 {
-  "id": "XXXXXXXX",
-  "service_account_id": "XXXXXXXX",
-  "created_at": "2024-XX-XXTXX:XX:XX.XXXXXXXZ",
-  "key_algorithm": "RSA_2048",
-  "public_key": "-----BEGIN PUBLIC KEY-----\nXXXXXXXX\n-----END PUBLIC KEY-----\n",
-  "private_key": "PLEASE DO NOT REMOVE THIS LINE! Yandex.Cloud SA Key ID <XXXXX>\n-----BEGIN PRIVATE KEY-----\nXXXXXXXXXXXXX==\n-----END PRIVATE KEY-----\n"
+    "key": {
+        "createdAt": "2018-10-30T15:55:00+00:00",
+        "description": "",
+        "id": "lfkoe35hsk58********",
+        "keyAlgorithm": "RSA_2048",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\n...\n-----END PUBLIC KEY-----\n",
+        "serviceAccountId": "ajepg0mjt06s********"
+    },
+    "privateKey": "-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n"
 }
 ```
 
