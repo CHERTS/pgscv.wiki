@@ -26,7 +26,7 @@ YAML settings:
 
 - **skip_conn_error_mode**: skip database connection errors when creating a monitoring service instance. Environment variable: `PGSCV_SKIP_CONN_ERROR_MODE`. Default false. Since version 0.9.3
 
-- **url_prefix**: Hostname prefix in `/targets` endpoint output. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Service-discovery]). Environment variable: `PGSCV_URL_PREFIX`. Default disabled. Since version 0.10.0
+- **url_prefix**: Hostname prefix in `/targets` endpoint output. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Service-discovery). Environment variable: `PGSCV_URL_PREFIX`. Default disabled. Since version 0.10.0
 
 - **conn_timeout**: PostgreSQL connection timeout in second. Environment variable: `PGSCV_CONN_TIMEOUT`. Default disabled. Since version 0.10.0
 
