@@ -2,3 +2,40 @@ Starting with pgSCV [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.
 
 Currently supported Cloud:
  - [Yandex Managed Service for PostgreSQL](https://yandex.cloud/ru/docs/managed-postgresql/)
+
+To automatically detect Yandex Managed Service for PostgreSQL clusters, you need to create a service account and get an IAM token in json format, save it to a file, for example `/etc/pgscv_yandex.json`:
+```
+{
+  "id": "XXXXXXXX",
+  "service_account_id": "XXXXXXXX",
+  "created_at": "2024-XX-XXTXX:XX:XX.XXXXXXXZ",
+  "key_algorithm": "RSA_2048",
+  "public_key": "-----BEGIN PUBLIC KEY-----\nXXXXXXXX\n-----END PUBLIC KEY-----\n",
+  "private_key": "PLEASE DO NOT REMOVE THIS LINE! Yandex.Cloud SA Key ID <XXXXX>\n-----BEGIN PRIVATE KEY-----\nXXXXXXXXXXXXX==\n-----END PRIVATE KEY-----\n"
+}
+```
+
+Next you need to edit the pgSCV configuration, for example `/etc/pgscv.yaml`:
+```
+listen_address: 0.0.0.0:9890
+skip_conn_error_mode: false
+conn_timeout: 3
+discovery:
+  yandex_mdb:
+    type: yandex-mdb
+    config:
+      - authorized_key: /etc/pgscv_yandex.json
+        folder_id: "ZZZZZZ"
+        user: "postgres_exporter"
+        password: "YYYYYY"
+        #password_from_env: DB_PASSWORD
+        refresh_interval: 5
+        clusters:
+          - name: ".*"
+            db:
+            exclude_name:
+            exclude_db:
+```
+
+You must specify in `folder_id` the identifier of the folder in which pgSCV will search for the PostgreSQL cluster, and also specify the login (`user`) and password (`password`) of the PostgreSQL user who has rights for monitoring. 
+You can specify the password via the environment variable specified in the `password_from_env` parameter (in this case, remove password from the `password` parameter).
