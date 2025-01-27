@@ -20,10 +20,10 @@ services:
     service_type: "postgres"
     conninfo: "postgres://pgscv:pa$$w0rd@127.0.0.1:5432/postgres"
   "postgres2": 
-    service_type: "pgbouncer"
+    service_type: "postgres"
     conninfo: "postgres://pgscv:pa$$w0rd@127.0.0.1:5433/postgres"
   "postgres3": 
-    service_type: "pgbouncer"
+    service_type: "postgres"
     conninfo: "postgres://pgscv:pa$$w0rd@127.0.0.1:5434/postgres"
 ```
 
