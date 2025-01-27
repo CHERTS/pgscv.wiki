@@ -39,5 +39,18 @@ discovery:
             exclude_db:
 ```
 
-You must specify in `folder_id` the identifier of the folder in which pgSCV will search for the PostgreSQL cluster, and also specify the login (`user`) and password (`password`) of the PostgreSQL user who has rights for monitoring. 
-You can specify the password via the environment variable specified in the `password_from_env` parameter (in this case, remove password from the `password` parameter).
+- **folder_id**: specifies the identifier of the folder in which pgSCV will search for the PostgreSQL cluster;
+
+- **user**: specifies the PostgreSQL user login who has rights for monitoring; 
+
+- **password**: specifies the PostgreSQL user password;
+
+- **password_from_env**: specifies the PostgreSQL password via the environment variable (DB_PASSWORD);
+
+- **refresh_interval**: specifies the interval for refreshing the cluster list information (in seconds);
+
+- **clusters**: cluster discovery parameters:
+    - **name**: regular expression to find clusters by name;
+    - **db**: regular expression to search database in cluster;
+    - **exclude_name**: regular expression to exclude cluster search by name;
+    - **exclude_db**: regular expression to exclude a database from cluster search;
