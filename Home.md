@@ -13,6 +13,9 @@ Effective version: [v0.9.7](https://github.com/cherts/pgscv/releases/tag/v0.9.7)
 
 #### Advanced
 - [Collectors](https://github.com/cherts/pgscv/wiki/Collectors)
+- [Support discovery and monitoring Cloud Managed Databases](https://github.com/cherts/pgscv/wiki/Monitoring-Cloud-Managed-Databases)
+- [Support Prometheus service discovery](https://github.com/cherts/pgscv/wiki/Service-discovery)
+- [Throttling](https://github.com/cherts/pgscv/wiki/Throttling)
 - [Builtin metrics](https://github.com/cherts/pgscv/wiki/Builtin-metrics)
 - [Security considerations](https://github.com/cherts/pgscv/wiki/Security-considerations)
 - [Setting up authentication and TLS](https://github.com/cherts/pgscv/wiki/Setting-up-authentication)
