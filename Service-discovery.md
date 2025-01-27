@@ -28,7 +28,6 @@ services:
 ```
 
 For example, a `/targets` output
-
 ```
 # curl -sL http://127.0.0.1:9890/targets | jq .
 [
@@ -38,6 +37,52 @@ For example, a `/targets` output
       "127.0.0.1:9890/metrics?target=postgres1",
       "127.0.0.1:9890/metrics?target=postgres2",
       "127.0.0.1:9890/metrics?target=postgres3"
+    ]
+  }
+]
+```
+
+You may notice that the json output contains the address `127.0.0.1`
+This address was determined automatically detecting on the request host address. If we try to get data from the external IP address of the server, we will see other information, for example:
+```
+# curl -sL http://10.200.10.1:9890/targets | jq .
+[
+  {
+    "targets": [
+      "10.200.10.1:9890/metrics?target=system:0",
+      "10.200.10.1:9890/metrics?target=postgres1",
+      "10.200.10.1:9890/metrics?target=postgres2",
+      "10.200.10.1:9890/metrics?target=postgres3"
+    ]
+  }
+]
+```
+
+You can define your address or hostname that will be output in json, for this purpose the `url_prefix` setting is used in the `/etc/pgscv.yaml` configuration file, for example:
+```
+listen_address: 0.0.0.0:9890
+url_prefix: "example.com"
+services:
+  "postgres1":
+    service_type: "postgres"
+    conninfo: "postgres://pgscv:pa$$w0rd@127.0.0.1:5432/postgres"
+  "postgres2": 
+    service_type: "postgres"
+    conninfo: "postgres://pgscv:pa$$w0rd@127.0.0.1:5433/postgres"
+  "postgres3": 
+    service_type: "postgres"
+    conninfo: "postgres://pgscv:pa$$w0rd@127.0.0.1:5434/postgres"
+```
+For example, a `/targets` output
+```
+# curl -sL http://10.200.10.1:9890/targets | jq .
+[
+  {
+    "targets": [
+      "example.com/metrics?target=system:0",
+      "example.com/metrics?target=postgres1",
+      "example.com/metrics?target=postgres2",
+      "example.com/metrics?target=postgres3"
     ]
   }
 ]
