@@ -37,6 +37,7 @@ YAML settings:
     - **conninfo**: connection string or DSN for connecting to service (only for service_type `postgres`, `pgbouncer`).
     - **baseurl**: base connection URI used for connecting to Patroni services (only for service_type `patroni`).
 
+- **discovery:**: dictionary of settings for cloud managed database discovery to which pgSCV should discovery and monitor. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Monitoring-Cloud-Managed-Databases)
 
 - **defaults**: default requisites for connecting to auto-discovered services (no environment variables supported). **This setting is marked as deprecated and will be removed in future releases. Please don't use it!**:
     - **postgres_dbname**: database name for connecting to services which are identified as Postgres. Default value: "postgres".
