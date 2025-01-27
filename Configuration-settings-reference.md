@@ -26,11 +26,11 @@ YAML settings:
 
 - **skip_conn_error_mode**: skip database connection errors when creating a monitoring service instance. Environment variable: `PGSCV_SKIP_CONN_ERROR_MODE`. Default false. Since version 0.9.3
 
-- **url_prefix**: Hostname prefix in `/targets` endpoint output. [For more information, in documentation](https://github.com/cherts/pgscv/wiki/Service-discovery]). Environment variable: `PGSCV_URL_PREFIX`. Default disabled. Since version 0.10.0
+- **url_prefix**: Hostname prefix in `/targets` endpoint output. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Service-discovery]). Environment variable: `PGSCV_URL_PREFIX`. Default disabled. Since version 0.10.0
 
 - **conn_timeout**: PostgreSQL connection timeout in second. Environment variable: `PGSCV_CONN_TIMEOUT`. Default disabled. Since version 0.10.0
 
-- **throttling_interval**: Throttling interval in seconds. [For more information, in documentation](https://github.com/cherts/pgscv/wiki/Throttling) Environment variable: `PGSCV_THROTTLING_INTERVAL`. Default disabled. Since version 0.10.0
+- **throttling_interval**: Throttling interval in seconds. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Throttling) Environment variable: `PGSCV_THROTTLING_INTERVAL`. Default disabled. Since version 0.10.0
 
 - **services**: dictionary of services to which pgSCV should connect and monitor. Environment variable: see [here](#configuring-connection-settings-using-environment-variables) for details. **If the setting is not specified, the pgSCV service will terminate.** See [example](#yaml-configuration-file-example) for details.
     - **service_type**: type of the service, must be one of `postgres`, `pgbouncer`, `patroni`.
