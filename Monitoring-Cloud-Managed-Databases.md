@@ -3,6 +3,8 @@ Starting with pgSCV [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.
 Currently supported Cloud:
  - [Yandex Managed Service for PostgreSQL](https://yandex.cloud/ru/docs/managed-postgresql/)
 
+### Yandex Managed Service for PostgreSQL
+
 To automatically detect Yandex Managed Service for PostgreSQL clusters, you need to create a service account and get an IAM token in json format, save it to a file, for example `/etc/pgscv_yandex.json`:
 ```
 {
