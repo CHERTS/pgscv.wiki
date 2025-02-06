@@ -20,7 +20,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
     - [Settings](#postgresql-settings)
     - [Statements](#postgresql-statements)
     - [Storage](#postgresql-storage)
-    - [Stat IO](#postgres-stat-io)
+    - [Stat IO](#postgresql-stat-io)
     - [Tables](#postrgesql-tables)
 
 - [Pgbouncer](#pgbouncer)
