@@ -20,7 +20,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
     - [Settings](#postgresql-settings)
     - [Statements](#postgresql-statements)
     - [Storage](#postgresql-storage)
-    - [Stat IO](#postgres-statio)
+    - [Stat IO](#postgres-stat-io)
     - [Tables](#postrgesql-tables)
 
 - [Pgbouncer](#pgbouncer)
@@ -143,7 +143,21 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_log_directory_bytes` The size of Postgres server LOG directory, in bytes.
 - `postgres_log_directory_files` The number of files in Postgres server LOG directory.
 
-#### PostgreSQL StatIO
+#### PostgreSQL Stat IO
+- `postgres_stat_io_reads` Number of read operations, each of the size specified in op_bytes.
+- `postgres_stat_io_read_time` Time spent in read operations in milliseconds (if [track_io_timing](https://www.postgresql.org/docs/current/runtime-config-statistics.html#GUC-TRACK-IO-TIMING) is enabled, otherwise zero)
+- `postgres_stat_io_writes` Number of write operations, each of the size specified in op_bytes.
+- `postgres_stat_io_write_time` Time spent in write operations in milliseconds (if [track_io_timing](https://www.postgresql.org/docs/current/runtime-config-statistics.html#GUC-TRACK-IO-TIMING) is enabled, otherwise zero)
+- `postgres_stat_io_writebacks` Number of units of size op_bytes which the process requested the kernel write out to permanent storage.
+- `postgres_stat_io_writeback_time` Time spent in writeback operations in milliseconds (if [track_io_timing](https://www.postgresql.org/docs/current/runtime-config-statistics.html#GUC-TRACK-IO-TIMING) is enabled, otherwise zero). This includes the time spent queueing write-out requests and, potentially, the time spent to write out the dirty data.
+- `postgres_stat_io_extends` Number of relation extend operations, each of the size specified in op_bytes.
+- `postgres_stat_io_extend_time` Time spent in extend operations in milliseconds (if [track_io_timing](https://www.postgresql.org/docs/current/runtime-config-statistics.html#GUC-TRACK-IO-TIMING) is enabled, otherwise zero)
+- `postgres_stat_io_hits` The number of times a desired block was found in a shared buffer.
+- `postgres_stat_io_evictions` Number of times a block has been written out from a shared or local buffer in order to make it available for another use.
+- `postgres_stat_io_reuses` The number of times an existing buffer in a size-limited ring buffer outside of shared buffers was reused as part of an I/O operation in the bulkread, bulkwrite, or vacuum contexts.
+- `postgres_stat_io_fsyncs` Number of fsync calls. These are only tracked in context normal.
+- `postgres_stat_io_fsync_time` Time spent in fsync operations in milliseconds (if [track_io_timing](https://www.postgresql.org/docs/current/runtime-config-statistics.html#GUC-TRACK-IO-TIMING) is enabled, otherwise zero)
+
 
 #### PostrgeSQL Tables
 - `postgres_table_idx_scan_total` Total number of index scans initiated on this table.
