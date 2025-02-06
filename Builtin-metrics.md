@@ -20,6 +20,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
     - [Settings](#postgresql-settings)
     - [Statements](#postgresql-statements)
     - [Storage](#postgresql-storage)
+    - [Stat IO](#postgres-statio)
     - [Tables](#postrgesql-tables)
 
 - [Pgbouncer](#pgbouncer)
@@ -141,6 +142,8 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_wal_directory_files` The number of files in Postgres server WAL directory.
 - `postgres_log_directory_bytes` The size of Postgres server LOG directory, in bytes.
 - `postgres_log_directory_files` The number of files in Postgres server LOG directory.
+
+#### PostgreSQL StatIO
 
 #### PostrgeSQL Tables
 - `postgres_table_idx_scan_total` Total number of index scans initiated on this table.
