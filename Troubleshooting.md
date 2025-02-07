@@ -47,16 +47,16 @@ date: Thu, 08 Feb 2024 12:13:04 GMT
 - Check log messages using `journalctl`
 ```
 # journalctl -fu pgscv
-Feb 08 12:18:31 openconnect-home pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"registered new service [system:0]"}
-Feb 08 12:18:31 openconnect-home pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"registered new service [postgres:5432]"}
-Feb 08 12:18:31 openconnect-home pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"registered new service [pgbouncer:6432]"}
-Feb 08 12:18:31 openconnect-home pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"listen on https://0.0.0.0:9890"}
-Feb 08 12:18:41 openconnect-home pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:18:41Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
-Feb 08 12:18:58 openconnect-home pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:18:58Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
-Feb 08 12:19:12 openconnect-home pgscv[59091]: 2024/02/08 12:19:12 http: TLS handshake error from 192.168.10.9:54052: remote error: tls: unknown certificate
-Feb 08 12:19:12 openconnect-home pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:19:12Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
-Feb 08 12:19:39 openconnect-home pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:19:39Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
-Feb 08 12:19:41 openconnect-home pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:19:41Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
+Feb 08 12:18:31 server pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"registered new service [system:0]"}
+Feb 08 12:18:31 server pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"registered new service [postgres:5432]"}
+Feb 08 12:18:31 server pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"registered new service [pgbouncer:6432]"}
+Feb 08 12:18:31 server pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"listen on https://0.0.0.0:9890"}
+Feb 08 12:18:41 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:18:41Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
+Feb 08 12:18:58 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:18:58Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
+Feb 08 12:19:12 server pgscv[59091]: 2024/02/08 12:19:12 http: TLS handshake error from 192.168.10.9:54052: remote error: tls: unknown certificate
+Feb 08 12:19:12 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:19:12Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
+Feb 08 12:19:39 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:19:39Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
+Feb 08 12:19:41 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:19:41Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
 ```
 
 - pgSCV has `--log-level` option, supported values are: debug, info, warn, error. Default value: info.
