@@ -28,7 +28,7 @@ discovery:
     config:
       - authorized_key: /etc/pgscv_yandex.json
         folder_id: "ZZZZZZ"
-        user: "postgres_exporter"
+        user: "pgscv"
         password: "YYYYYY"
         #password_from_env: DB_PASSWORD
         refresh_interval: 5
