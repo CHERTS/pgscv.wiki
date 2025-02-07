@@ -40,7 +40,7 @@ date: Thu, 08 Feb 2024 12:13:04 GMT
 
 - Try to request particular metrics, count or filter using `grep`.
 ```
-# curl -s http://127.0.0.1:9890/metrics | grep -c '^postgres_'
+# curl -sL http://127.0.0.1:9890/metrics | grep -c '^postgres_'
 700
 ```
 
