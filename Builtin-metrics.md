@@ -21,6 +21,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
     - [Statements](#postgresql-statements)
     - [Storage](#postgresql-storage)
     - [Stat IO](#postgresql-stat-io)
+    - [Stat SLRU](#postgresql-stat-slru)
     - [Tables](#postrgesql-tables)
 
 - [Pgbouncer](#pgbouncer)
@@ -158,6 +159,14 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_stat_io_fsyncs` Number of fsync calls. These are only tracked in context normal.
 - `postgres_stat_io_fsync_time` Time spent in fsync operations in milliseconds (if [track_io_timing](https://www.postgresql.org/docs/current/runtime-config-statistics.html#GUC-TRACK-IO-TIMING) is enabled, otherwise zero)
 
+#### PostgreSQL Stat SLRU
+- `postgres_stat_slru_blks_exists` Number of blocks checked for existence for this SLRU.
+- `postgres_stat_slru_blks_hit` Number of times disk blocks were found already in the SLRU, so that a read was not necessary (this only includes hits in the SLRU, not the operating system's file system cache).
+- `postgres_stat_slru_blks_read` Number of disk blocks read for this SLRU.
+- `postgres_stat_slru_blks_written` Number of disk blocks written for this SLRU.
+- `postgres_stat_slru_blks_zeroed` Number of blocks zeroed during initializations.
+- `postgres_stat_slru_flushes` Number of flushes of dirty data for this SLRU.
+- `postgres_stat_slru_truncates` Number of truncates for this SLRU.
 
 #### PostrgeSQL Tables
 - `postgres_table_idx_scan_total` Total number of index scans initiated on this table.
