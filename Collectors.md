@@ -45,6 +45,7 @@ Some of PostgreSQL collectors have specific requirements such as PostgreSQL vers
 | postgres/settings | `pg_show_all_settings()` | current settings | |
 | postgres/storage | DATADIR paths | data files/directories usage stats | \>= Postgres 10, access to local filesystem |
 | postgres/stat_io | `pg_stat_io` | [I/O statistics](https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-IO-VIEW) | \>= Postgres 16 |
+| postgres/stat_slru | `pg_stat_slru` | [SLRU (simple least-recently-used) caches statistics](https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-SLRU-VIEW) | \>= Postgres 13 |
 | postgres/tables | `pg_stat_user_tables`, `pg_statio_user_tables` | tables usage and IO stats | |
 | postgres/wal | `pg_stat_wal`, `WAL` functions | WAL usage (records, FPIs, bytes) | |
 | postgres/custom |  | user-defined metrics based on SQL queries | |
