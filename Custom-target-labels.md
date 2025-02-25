@@ -4,7 +4,7 @@ Version [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.0) introduce
 
 Support for custom labels in the `/targets` endpoint was a major improvement.
 
-Below I will give an example of `pgscv.yaml` configuration using this functionality and what results we will see with it.
+Complete YAML configuration file example:
 ```
 listen_address: 0.0.0.0:9890
 services:
