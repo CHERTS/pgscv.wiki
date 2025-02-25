@@ -21,6 +21,7 @@ Effective version: [v0.12.0](https://github.com/cherts/pgscv/releases/tag/v0.12.
 - [Troubleshooting](https://github.com/cherts/pgscv/wiki/Troubleshooting)
 
 #### Features
+- [Concurrency](https://github.com/cherts/pgscv/wiki/Concurrency)
 - [Throttling](https://github.com/cherts/pgscv/wiki/Throttling)
 - [Configuring user-defined metrics](https://github.com/cherts/pgscv/wiki/Configuring-user-defined-metrics)
 - [Uninstall](https://github.com/cherts/pgscv/wiki/Uninstall)
