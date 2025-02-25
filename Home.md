@@ -21,7 +21,7 @@ Effective version: [v0.13.0](https://github.com/cherts/pgscv/releases/tag/v0.13.
 - [Troubleshooting](https://github.com/cherts/pgscv/wiki/Troubleshooting)
 
 #### Features
-- [Target labels](https://github.com/cherts/pgscv/wiki/Target-labels)
+- [Custom target labels](https://github.com/cherts/pgscv/wiki/Custom-target-labels)
 - [Concurrency limitting](https://github.com/cherts/pgscv/wiki/Concurrency)
 - [Throttling](https://github.com/cherts/pgscv/wiki/Throttling)
 - [Configuring user-defined metrics](https://github.com/cherts/pgscv/wiki/Configuring-user-defined-metrics)
