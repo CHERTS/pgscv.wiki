@@ -56,3 +56,36 @@ For example, a `/targets` output
 ```
 
 After Prometheus (VictoriaMetrics) performs service discovery, each service (postgres1 and postgres2) will have its own `scrape_interval` and `scrape_timeout` parameters set, and the `datacenter` label will be added to each `postgres_` metric.
+
+Getting test metrics from VictoriaMetrics (clustered) using curl:
+```
+# curl -XGET -G 'http://127.0.0.1:8427/select/0/prometheus/api/v1/query' --data-urlencode 'query=postgres_up{service_id="postgres1"}' | jq .
+{
+  "status": "success",
+  "isPartial": false,
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "__name__": "postgres_up",
+          "datacenter": "dc1",
+          "host": "postgres1",
+          "instance": "pgscv:9890",
+          "job": "pgscv",
+          "port": "5432",
+          "service_id": "postgres1"
+        },
+        "value": [
+          1740482199,
+          "1"
+        ]
+      }
+    ]
+  },
+  "stats": {
+    "seriesFetched": "2",
+    "executionTimeMsec": 2
+  }
+}
+```
