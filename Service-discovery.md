@@ -1,4 +1,4 @@
-Starting with pgSCV [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.0), it has become possible to split the `/metrics` endpoint into a per-service version in the form of `/metrics?target=service_name` endpoints, and the `/targets` endpoint is also available, which contains a list of all endpoints in json format for setting up automatic endpoint discovery in using VictoriaMetrics ([http_sd_configs](https://docs.victoriametrics.com/sd_configs/#http_sd_configs)).
+Starting with pgSCV version [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.0), it has become possible to split the `/metrics` endpoint into a per-service version in the form of `/metrics?target=service_name` endpoints, and the `/targets` endpoint is also available, which contains a list of all endpoints in json format for setting up automatic endpoint discovery in using VictoriaMetrics ([http_sd_configs](https://docs.victoriametrics.com/sd_configs/#http_sd_configs)).
 
 Since version 0.13.0 you can add [custom labels using the target_labels parameter](https://github.com/cherts/pgscv/wiki/Custom-target-labels)
 
