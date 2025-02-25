@@ -32,6 +32,11 @@ discovery:
         password: "YYYYYY"
         #password_from_env: DB_PASSWORD
         refresh_interval: 5
+        target_labels:
+          - name: folder_id
+            value: "ZZZZZZ"
+          - name: __scrape_interval__
+            value: 1m
         clusters:
           - name: ".*"
             db:
