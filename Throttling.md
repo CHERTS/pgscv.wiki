@@ -6,3 +6,6 @@ This can happen when we use a cluster version of VictoriaMetrics where different
 If you set the `throttling_interval` parameter (environment variable `PGSCV_THROTTLING_INTERVAL`), any attempt to get metrics from the `/metrics` and `/metrics?target=XXX` endpoints will return an empty result (http code 200), and the connection to the database will not be established.
 
 This way we can guarantee that any metrics collection agent will not be able to get data more often than once every `throttling_interval` seconds.
+
+If you are using a clustered version of VictoriaMetrics and multiple vmagents are polling a single pgSCV instance, you may see gaps in the graphs when using `throttling_interval`. To solve this problem, you need to disable vmagent staleness markers using the `-promscrape.noStaleMarkers` or `no_stale_markers: true` parameter, [see VMagent docs for more informations](https://docs.victoriametrics.com/vmagent/#prometheus-staleness-markers)
+
