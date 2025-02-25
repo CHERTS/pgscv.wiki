@@ -56,6 +56,8 @@ discovery:
 
 - **refresh_interval**: specifies the interval for refreshing the cluster list information (in minutes);
 
+- **target_labels**: specifies the custom labels, since version 0.13.0
+
 - **clusters**: cluster discovery parameters:
     - **name**: regular expression to find clusters by name;
     - **db**: regular expression to search database in cluster;
