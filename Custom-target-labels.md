@@ -1,4 +1,4 @@
-Starting with pgSCV [0.13.0](https://github.com/CHERTS/pgscv/releases/tag/v0.13.0), it has become possible to use custom labels in `/targets` endpoint.
+Starting with pgSCV version [0.13.0](https://github.com/CHERTS/pgscv/releases/tag/v0.13.0), it has become possible to use custom labels in `/targets` endpoint.
 
 Version [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.0) introduces support for the Prometheus (VictoriaMetrics) discovery service. You can read about this in detail [on the documentation page](https://github.com/cherts/pgscv/wiki/Service-discovery).
 
