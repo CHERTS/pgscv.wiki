@@ -1,7 +1,7 @@
 ### Installing pgSCV from tar.gz on Ubuntu 22.04.
 
 #### TLDR
-In this tutorial we are going to configure system and install pgSCV from `.tar.gz` archive on Ubuntu 20.04.
+In this tutorial we are going to configure system and install pgSCV from `.tar.gz` archive on Ubuntu 22.04.
 - create dedicated monitoring roles in Postgres and Pgbouncer (optional)
 - install pgSCV from `tar.gz` on Ubuntu 22.04
   Finally, pgSCV will be started as a service via systemd under the postgres user
@@ -82,9 +82,9 @@ In this example we connect to Pgbouncer built-in database and ask its version.
 
 ### Install pgSCV
 
-Download the `tar.gz` archive and install it. In this tutorial, [v0.12.0](https://github.com/cherts/pgscv/releases/tag/v0.12.0) is used, check out the latest version in [releases](https://github.com/cherts/pgscv/releases) page.
+Download the `tar.gz` archive and install it. In this tutorial, [v0.13.0](https://github.com/cherts/pgscv/releases/tag/v0.13.0) is used, check out the latest version in [releases](https://github.com/cherts/pgscv/releases) page.
 ```
-curl -s -L https://github.com/cherts/pgscv/releases/download/v0.12.0/pgscv_0.12.0_linux_$(uname -m).tar.gz -o - | tar xzf - -C /usr/sbin pgscv
+curl -s -L https://github.com/cherts/pgscv/releases/download/v0.13.0/pgscv_0.13.0_linux_$(uname -m).tar.gz -o - | tar xzf - -C /usr/sbin pgscv
 ```
 
 ### Base configuring pgSCV
