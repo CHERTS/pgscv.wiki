@@ -1,4 +1,4 @@
-Starting with pgSCV [0.13.0](https://github.com/CHERTS/pgscv/releases/tag/v0.13.0), it has become possible to to concurrency control and limiting.
+Starting with pgSCV [0.13.0](https://github.com/CHERTS/pgscv/releases/tag/v0.13.0), it has become possible to concurrency control and limiting.
 
 pgSCV collects monitoring metrics in parallel mode. It can establish up to 20+ parallel connections (number of connections = number of collectors) to the database.
 
