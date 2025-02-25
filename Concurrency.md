@@ -13,13 +13,10 @@ Complete YAML configuration file example:
 listen_address: 127.0.0.1:9890
 concurrency_limit: 5
 services:
-  "postgres1:5432":
+  "postgres1":
     service_type: "postgres"
-    conninfo: "postgres://postgres:password@127.0.0.1:5432/postgres"
-  "postgres2:5433":
+    conninfo: "postgres://pgscv:pa$$w0rd@postgres1:5432/db1"
+  "postgres2":
     service_type: "postgres"
-    conninfo: "postgres://postgres:password@127.0.0.1:5433/postgres"
-  "postgres3:5434":
-    service_type: "postgres"
-    conninfo: "postgres://postgres:password@127.0.0.1:5434/postgres"
+    conninfo: "postgres://pgscv:pa$$w0rd@postgres2:5432/db2"
 ```
