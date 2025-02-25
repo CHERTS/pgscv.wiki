@@ -24,6 +24,8 @@ YAML settings:
 
 - **collect_top_index**: collect only statistics for the TOP k indexes in the postgres/indexes collector. Environment variable: `PGSCV_COLLECT_TOP_INDEX`. Default disabled. Since version 0.9.0
 
+- **concurrency_limit**: it is possible to limit the parallel collection of monitoring data from the database to control the load created by the exporter. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Concurrency). Environment variable: `PGSCV_CONCURRENCY_LIMIT `. Default disabled. Since version 0.13.0
+
 - **skip_conn_error_mode**: skip database connection errors when creating a monitoring service instance. Environment variable: `PGSCV_SKIP_CONN_ERROR_MODE`. Default false. Since version 0.9.3
 
 - **url_prefix**: hostname prefix in `/targets` endpoint output. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Service-discovery). Environment variable: `PGSCV_URL_PREFIX`. Default disabled. Since version 0.10.0
@@ -92,9 +94,10 @@ no_track_mode: false
 #collect_top_query: 10
 #collect_top_table: 10
 #collect_top_index: 10
+concurrency_limit: 5
 skip_conn_error_mode: false
 #url_prefix: "example.com"
-#conn_timeout: 3
+conn_timeout: 3
 #throttling_interval: 25
 services:
   "postgres1:5432":
