@@ -7,5 +7,5 @@ If you set the `throttling_interval` parameter (environment variable `PGSCV_THRO
 
 This way we can guarantee that any metrics collection agent will not be able to get data more often than once every `throttling_interval` seconds.
 
-If you are using a clustered version of VictoriaMetrics and multiple vmagents are polling a single pgSCV instance, you may see gaps in the graphs when using `throttling_interval`. To solve this problem, you need to disable vmagent staleness markers using the `-promscrape.noStaleMarkers` or `no_stale_markers: true` parameter, [see VMagent docs for more informations](https://docs.victoriametrics.com/vmagent/#prometheus-staleness-markers)
+If you are using a clustered version of VictoriaMetrics and multiple vmagents are polling a single pgSCV instance, you may see gaps in the graphs when using `throttling_interval`. To solve this problem, you need to disable vmagent staleness markers using the `-promscrape.noStaleMarkers` or `no_stale_markers: true` parameter, [see VMagent docs for more informations](https://docs.victoriametrics.com/vmagent/#prometheus-staleness-markers). [See demo-lab for an example of using the no_stale_markers parameter](https://github.com/CHERTS/pgscv/blob/master/deploy/demo-lab/vmagent/vmagent-cluster.yaml#L8)
 
