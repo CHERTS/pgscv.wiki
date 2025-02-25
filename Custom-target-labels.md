@@ -8,9 +8,9 @@ Below I will give an example of `pgscv.yaml` configuration using this functional
 ```
 listen_address: 0.0.0.0:9890
 services:
-  "service1":
+  "postgres1":
     service_type: "postgres"
-    conninfo: "postgres://pgscv:XXXXX@Z.Z.Z.Z:5432/db1"
+    conninfo: "postgres://pgscv:XXXXX@postgres1:5432/db1"
     target_labels:
         - name: __scrape_interval__
           value: 5m
@@ -18,9 +18,9 @@ services:
           value: 2m
         - name: datacenter
           value: dc1
-  "service2":
+  "postgres2":
     service_type: "postgres"
-    conninfo: "postgres://pgscv:XXXXX@Y.Y.Y.Y:5432/db2"
+    conninfo: "postgres://pgscv:XXXXX@postgres2:5432/db2"
     target_labels:
         - name: __scrape_interval__
           value: 2m
@@ -37,7 +37,7 @@ For example, a `/targets` output
         "targets": ["X.X.X.X:9890/metrics?target=system:0"]
     },
     {
-        "targets": ["X.X.X.X:9890/metrics?target=service1"],
+        "targets": ["X.X.X.X:9890/metrics?target=postgres1"],
         "labels": {
             "datacenter": "dc1",
             "__scrape_interval__": "5m",
@@ -45,7 +45,7 @@ For example, a `/targets` output
         }
     },
     {
-        "targets": ["X.X.X.X:9890/metrics?target=service2"],
+        "targets": ["X.X.X.X:9890/metrics?target=postgres2"],
         "labels": {
             "datacenter": "dc2",
             "__scrape_interval__": "2m",
@@ -55,4 +55,4 @@ For example, a `/targets` output
 ]
 ```
 
-After Prometheus (VictoriaMetrics) performs service discovery, each service (service1 and service2) will have its own `scrape_interval` and `scrape_timeout` parameters set, and the `datacenter` label will be added to each `postgres_` metric.
+After Prometheus (VictoriaMetrics) performs service discovery, each service (postgres1 and postgres2) will have its own `scrape_interval` and `scrape_timeout` parameters set, and the `datacenter` label will be added to each `postgres_` metric.
