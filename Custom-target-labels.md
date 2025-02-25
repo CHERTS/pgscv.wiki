@@ -10,7 +10,7 @@ listen_address: 0.0.0.0:9890
 services:
   "postgres1":
     service_type: "postgres"
-    conninfo: "postgres://pgscv:XXXXX@postgres1:5432/db1"
+    conninfo: "postgres://pgscv:pa$$w0rd@postgres1:5432/db1"
     target_labels:
         - name: __scrape_interval__
           value: 5m
@@ -20,7 +20,7 @@ services:
           value: dc1
   "postgres2":
     service_type: "postgres"
-    conninfo: "postgres://pgscv:XXXXX@postgres2:5432/db2"
+    conninfo: "postgres://pgscv:pa$$w0rd@postgres2:5432/db2"
     target_labels:
         - name: __scrape_interval__
           value: 2m
