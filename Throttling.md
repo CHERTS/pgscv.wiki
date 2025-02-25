@@ -1,4 +1,4 @@
-Starting with pgSCV [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.0), it has become possible to throttling.
+Starting with pgSCV [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.0), it has become possible to throttling the interval at which Prometheus data is returned.
 
 When scraping metrics from `/metrics` and `/metrics?target=XXX` endpoints is very frequent, it can create an extra load on the database.
 This can happen when we use a cluster version of VictoriaMetrics where different vmagents (from different availability zones) access one pgSCV for data.
