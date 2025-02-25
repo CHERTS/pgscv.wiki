@@ -1,5 +1,7 @@
 Starting with pgSCV [0.10.0](https://github.com/CHERTS/pgscv/releases/tag/v0.10.0), it has become possible to discovery and monitoring Cloud Managed Databases.
 
+Since version 0.13.0 you can add [custom labels using the `target_labels` parameter](https://github.com/cherts/pgscv/wiki/Custom-target-labels)
+
 Currently supported Cloud:
  - [Yandex Managed Service for PostgreSQL](https://yandex.cloud/ru/docs/managed-postgresql/)
 
