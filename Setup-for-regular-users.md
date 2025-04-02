@@ -4,7 +4,8 @@
 In this tutorial we are going to configure system and install pgSCV from `.tar.gz` archive on Ubuntu 22.04.
 - create dedicated monitoring roles in Postgres and Pgbouncer (optional)
 - install pgSCV from `tar.gz` on Ubuntu 22.04
-  Finally, pgSCV will be started as a service via systemd under the postgres user
+
+Finally, pgSCV will be started as a service via systemd under the postgres user
 
 
 #### Content:
