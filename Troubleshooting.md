@@ -44,7 +44,7 @@ date: Thu, 08 Feb 2024 12:13:04 GMT
 700
 ```
 
-- Check log messages using `journalctl`
+- Check log messages using `journalctl -fu pgscv`
 ```
 # journalctl -fu pgscv
 Feb 08 12:18:31 server pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"registered new service [system:0]"}
