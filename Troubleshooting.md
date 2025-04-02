@@ -44,7 +44,7 @@ date: Thu, 08 Feb 2024 12:13:04 GMT
 700
 ```
 
-- Check log messages using `journalctl -fu pgscv`
+- Check log messages using `journalctl`
 ```
 # journalctl -fu pgscv
 Feb 08 12:18:31 server pgscv[59091]: {"level":"info","service":"pgscv","time":"2024-02-08T12:18:31Z","message":"registered new service [system:0]"}
@@ -59,4 +59,4 @@ Feb 08 12:19:39 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2
 Feb 08 12:19:41 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:19:41Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
 ```
 
-- pgSCV has `--log-level` option, supported values are: `debug`, `info`, `warn`, `error`. Default value: `info`
+- Increasing log level in pgSCV, see `--log-level` option, supported values are: `debug`, `info`, `warn`, `error`. Default value: `info`
