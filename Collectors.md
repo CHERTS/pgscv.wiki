@@ -37,7 +37,7 @@ Some of PostgreSQL collectors have specific requirements such as PostgreSQL vers
 | postgres/indexes | `pg_stat_user_indexes`, `pg_statio_user_indexes` | indexes usage and IO stats | This collector can cause an increase in the load on the database with a large number of indexes, enabling [collect_top_index](https://github.com/cherts/pgscv/wiki/Configuration-settings-reference) parameter in pgSCV |
 | postgres/functions | `pg_stat_user_functions` | functions usage and timings stats | |
 | postgres/locks | `pg_locks` | current activity locks | |
-| postgres/logs | System paths | Postgres log messages |  \>= Postgres 10, logging_collector = on, access to local filesystem |
+| postgres/logs | System paths | Postgres log messages |  \>= Postgres 10, logging_collector = on, log_destination = stderr, access to local filesystem |
 | postgres/replication | `pg_stat_replication` | replication stats | |
 | postgres/replication_slots | `pg_replication_slots` | replication slots usage stats | |
 | postgres/statements | `pg_stat_statements` | executed statements stats | pg_stat_statements must be enabled, collecting statistics on queries in a highly loaded database can cause an increase in load, enabling [collect_top_query](https://github.com/cherts/pgscv/wiki/Configuration-settings-reference) parameter in pgSCV |
