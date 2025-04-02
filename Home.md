@@ -8,7 +8,7 @@ Effective version: [v0.13.0](https://github.com/cherts/pgscv/releases/tag/v0.13.
 - [Getting started](https://github.com/cherts/pgscv/wiki/Getting-started)
 - [Configuration settings reference](https://github.com/cherts/pgscv/wiki/Configuration-settings-reference)
 - [Running on Docker](https://github.com/cherts/pgscv/wiki/Running-on-docker)
-- [Setup on Ubuntu 22.04 for regular users](https://github.com/cherts/pgscv/wiki/Setup-for-regular-users)
+- [Setup for regular users](https://github.com/cherts/pgscv/wiki/Setup-for-regular-users)
 
 
 #### Advanced
