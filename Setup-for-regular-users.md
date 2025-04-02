@@ -104,6 +104,8 @@ Tag `postgres:5432` is considered as unique ID and will be attached as the `serv
 
 Create pgSCV default configuration in `/etc/pgscv.yaml` with the credentials created in previous steps.
 
+Replace the `postgres` database in the connection string (`conninfo`) with your real database.
+
 ```
 cat << EOF > /etc/pgscv.yaml
 services:
