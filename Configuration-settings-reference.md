@@ -5,6 +5,8 @@ pgSCV configuration settings can be defined using YAML configuration file or env
 - When configuration file is not specified, pgSCV is looking for configuration settings in environment variables PGSCV_CONFIG_FILE.
 - If no environment variables found, pgSCV runs with default settings.
 
+Logging level could be specified at startup using `--log-level` option. Default: `info`. Avaliable: `debug`, `info`, `warn`, `error`.  If option not specified, pgSCV is looking for configuration settings in environment variables LOG_LEVEL.
+
 YAML settings:
 
 - **listen_address**: network address and port where the application should listen on. Environment variable: `PGSCV_LISTEN_ADDRESS`. Default value: `127.0.0.1:9890`.
