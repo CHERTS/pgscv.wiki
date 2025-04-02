@@ -59,4 +59,4 @@ Feb 08 12:19:39 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2
 Feb 08 12:19:41 server pgscv[59091]: {"level":"warn","service":"pgscv","time":"2024-02-08T12:19:41Z","message":"read 'kernel.sched_migration_cost_ns' failed: open /proc/sys/kernel/sched_migration_cost_ns: no such file or directory; skip"}
 ```
 
-- pgSCV has `--log-level` option, supported values are: debug, info, warn, error. Default value: info.
+- pgSCV has `--log-level` option, supported values are: `debug`, `info`, `warn`, `error`. Default value: `info`
