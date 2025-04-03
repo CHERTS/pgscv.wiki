@@ -17,13 +17,13 @@
 
 - Check pgSCV exists in process list
 ```
-# ps auxf |grep [p]gscv
+# ps auxf | grep [p]gscv
 postgres   58904  0.0  0.6 1237344 12124 ?       Ssl  12:11   0:00 /usr/sbin/pgscv --config-file=/etc/pgscv.yaml
 ```
 
 - Check port is opened by pgSCV - port specified in YAML configuration should be opened (or default one)
 ```
-# ss -luntp |grep pgscv
+# ss -luntp | grep pgscv
 tcp   LISTEN 0      4096               *:9890            *:*    users:(("pgscv",pid=58904,fd=3))
 
 # netstat -ltupn | grep pgscv
