@@ -2,7 +2,7 @@
 
 TLDR: download and run pgSCV, scrape metrics with cURL.
 
-1. Go to [releases](https://github.com/cherts/pgscv/releases) page and select latest release, for example [v0.13.0](https://github.com/cherts/pgscv/releases/tag/v0.14.0). Copy url of `.tar.gz` archive from assets section.
+1. Go to [releases](https://github.com/cherts/pgscv/releases) page and select latest release, for example [v0.14.0](https://github.com/cherts/pgscv/releases/tag/v0.14.0). Copy url of `.tar.gz` archive from assets section.
 
 2. Go to the server and download and unpack archive using cURL utility.
 ```
