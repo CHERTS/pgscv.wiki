@@ -22,6 +22,8 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
     - [Storage](#postgresql-storage)
     - [Stat IO](#postgresql-stat-io)
     - [Stat SLRU](#postgresql-stat-slru)
+    - [Stat SSL](#postgresql-stat-ssl)
+    - [Stat Subscription](#postgresql-stat-subscription)
     - [Tables](#postrgesql-tables)
 
 - [Pgbouncer](#pgbouncer)
@@ -167,6 +169,19 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_stat_slru_blks_zeroed` Number of blocks zeroed during initializations.
 - `postgres_stat_slru_flushes` Number of flushes of dirty data for this SLRU.
 - `postgres_stat_slru_truncates` Number of truncates for this SLRU.
+
+#### PostgreSQL Stat SSL
+
+- `postgres_stat_ssl_conn_number` Number of SSL connections.
+
+#### PostgreSQL Stat Subscription
+
+- `postgres_stat_subscription_error_count` Number of times an error occurred (applying changes OR initial table synchronization).
+- `postgres_stat_subscription_msg_recv_time` Receipt time of last message received from origin WAL sender.
+- `postgres_stat_subscription_msg_send_time` Send time of last message received from origin WAL sender.
+- `postgres_stat_subscription_reported_time` Time of last write-ahead log location reported to origin WAL sender.
+- `postgres_stat_subscription_received_lsn` Last write-ahead log location received.
+- `postgres_stat_subscription_reported_lsn` Last write-ahead log location reported to origin WAL sender.
 
 #### PostrgeSQL Tables
 - `postgres_table_idx_scan_total` Total number of index scans initiated on this table.
