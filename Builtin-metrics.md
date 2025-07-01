@@ -17,6 +17,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
     - [Locks](#postgresql-locks)
     - [Logs](#postgresql-logs)
     - [Replication](#postgresql-replication)
+    - [WAL](#postgresql-wal)
     - [Settings](#postgresql-settings)
     - [Statements](#postgresql-statements)
     - [Storage](#postgresql-storage)
@@ -86,6 +87,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_database_xact_commits_total` Total number of transactions had been committed.
 - `postgres_database_xact_rollbacks_total` Total number of transactions had been rolled back.
 - `postgres_xacts_left_before_wraparound` The number of transactions left before force shutdown due to XID wraparound.
+- `postgres_database_parallel_workers` Total number of parallel workers to launch and launched in this database (only PostgreSQL v18+).
 
 #### PostgreSQL Functions
 - `postgres_function_calls_total` Total number of times functions had been called.
@@ -111,11 +113,22 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_log_warning_messages_total` Total number of WARNING log messages written.
 
 #### PostgreSQL Replication
-- `postgres_wal_written_bytes_total` Total amount of WAL written (or received in case of standby), in bytes.
+- `postgres_wal_written_bytes_total` Total amount of WAL written (or received in case of standby) since cluster init, in bytes.
 - `postgres_replication_lag_bytes` Number of bytes standby is behind than primary in each WAL processing phase.
 - `postgres_replication_lag_seconds` Number of seconds standby is behind than primary in each WAL processing phase.
 - `postgres_replication_lag_total_bytes` Number of bytes standby is behind than primary including all phases.
 - `postgres_replication_lag_total_seconds` Number of seconds standby is behind than primary including all phases.
+
+#### PostgreSQL WAL
+- `postgres_wal_records_total` - Total number of WAL records generated (zero in case of standby).
+- `postgres_wal_fpi_total` - Total number of WAL full page images generated (zero in case of standby).
+- `postgres_wal_bytes_total` - Total amount of WAL generated (zero in case of standby) since last stats reset, in bytes.
+- `postgres_wal_buffers_full_total` - Total number of times WAL data was written to disk because WAL buffers became full (zero in case of standby).
+- `postgres_wal_write_total` - Total number of times WAL buffers were written out to disk via XLogWrite request (zero in case of standby).
+- `postgres_wal_sync_total` - Total number of times WAL files were synced to disk via issue_xlog_fsync request (zero in case of standby).
+- `postgres_wal_seconds_total` - Total amount of time spent processing WAL buffers by each operation (zero in case of standby), in seconds.
+- `postgres_wal_seconds_all_total` - Total amount of time spent processing WAL buffers (zero in case of standby), in seconds.
+- `postgres_wal_stats_reset_time` - Time at which WAL statistics were last reset, in unixtime.
 
 #### PostgreSQL Settings
 - `postgres_service_files_info` Labeled information about Postgres system files.
@@ -186,6 +199,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_stat_subscription_reported_time` Time of last write-ahead log location reported to origin WAL sender.
 - `postgres_stat_subscription_received_lsn` Last write-ahead log location received.
 - `postgres_stat_subscription_reported_lsn` Last write-ahead log location reported to origin WAL sender.
+- `postgres_stat_subscription_confl_count` Number of times an additional conflict error occurred (only PostgreSQL v18+).
 
 #### PostrgeSQL Tables
 - `postgres_table_idx_scan_total` Total number of index scans initiated on this table.
