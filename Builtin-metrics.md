@@ -71,6 +71,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 #### PostgreSQL Recovery
 - `postgres_recovery_conflicts_total` Total number of recovery conflicts occurred by each conflict type.
 - `postgres_recovery_info` Current recovery state, 0 - not in recovery; 1 - in recovery.
+- `postgres_recovery_pause` Current recovery pause state, 0 - recovery pause is not requested; 1 - recovery pause is requested.
 
 #### PostgreSQL Databases
 - `postgres_database_blk_time_seconds` Time spent accessing data file blocks by backends in this database in each access type, in seconds.
