@@ -7,6 +7,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 ---
 
 - PostgreSQL:
+    - [General](#postgresql-general)
     - [Activity](#postgresql-activity)
     - [WAL Archiver](#postgresql-wal-archiver)
     - [Checkpointer and Background Writer](#postgresql-checkpointer-and-background-writer)
@@ -42,6 +43,9 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 
 
 ---
+#### PostgreSQL General
+- `postgres_up` State of PostgreSQL service: 0 is down, 1 is up.
+- `postgres_start_time_seconds ` Postgres start time, in unixtime.
 
 #### PostgreSQL Activity
 - `postgres_activity_connections_all_in_flight` Number of all connections in-flight.
