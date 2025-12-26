@@ -48,6 +48,7 @@ Some of PostgreSQL collectors have specific requirements such as PostgreSQL vers
 | postgres/stat_slru | `pg_stat_slru` | [SLRU (simple least-recently-used) caches statistics](https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-SLRU-VIEW) | \>= Postgres 13 |
 | postgres/stat_ssl | `pg_stat_ssl` | SSL stats | >= Postgres 9.5 |
 | postgres/stat_subscription | `pg_stat_subscription`, `pg_stat_subscription_stats` | Subscription stats | >= Postgres 10 |
+| postgres/subscription_rel | `pg_subscription_rel`, `pg_stat_subscription` | Table subscription stats | >= Postgres 10 |
 | postgres/tables | `pg_stat_user_tables`, `pg_statio_user_tables` | tables usage and IO stats | This collector can cause an increase in the load on the database with a large number of tables, enabling [collect_top_table](https://github.com/cherts/pgscv/wiki/Configuration-settings-reference) parameter in pgSCV |
 | postgres/wal | `pg_stat_wal`, `WAL` functions | WAL usage (records, FPIs, bytes) | |
 | postgres/custom |  | user-defined metrics based on SQL queries | |
