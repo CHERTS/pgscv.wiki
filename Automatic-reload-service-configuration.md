@@ -4,7 +4,7 @@ If these parameters are changed during operation (for example, if the PostgreSQL
 
 Enabling the `refresh_service_config_interval` parameter to allows PgSCV to periodically check database instance parameters.
 
-You can also reload the parameters using the `/flush-services-config` endpoint, for example, using curl:
+You can also manual reload using the `/flush-services-config` endpoint, for example, using curl:
 
 ```
 curl -sL http://127.0.0.1:9890/flush-services-config
