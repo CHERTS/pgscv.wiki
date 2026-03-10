@@ -11,6 +11,7 @@ curl -sL http://127.0.0.1:9890/flush-services-config
 ```
 
 Complete YAML configuration file example:
+```
 listen_address: 127.0.0.1:9890
 refresh_service_config_interval: 12h
 services:
@@ -20,3 +21,4 @@ services:
   "postgres2":
     service_type: "postgres"
     conninfo: "postgres://pgscv:pa$$w0rd@postgres2:5432/db2"
+```
