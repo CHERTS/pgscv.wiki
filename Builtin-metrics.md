@@ -26,6 +26,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
     - [Stat SLRU](#postgresql-stat-slru)
     - [Stat SSL](#postgresql-stat-ssl)
     - [Stat Subscription](#postgresql-stat-subscription)
+    - [Stat Subscription Rel](#postgresql-stat-subscription-rel)
     - [Tables](#postrgesql-tables)
 
 - [Pgbouncer](#pgbouncer)
@@ -204,6 +205,10 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_stat_subscription_received_lsn` Last write-ahead log location received.
 - `postgres_stat_subscription_reported_lsn` Last write-ahead log location reported to origin WAL sender.
 - `postgres_stat_subscription_confl_count` Number of times an additional conflict error occurred (only PostgreSQL v18+).
+
+#### PostgreSQL Stat Subscription Rel
+
+- `postgres_subscription_rel_count` Count tables in replication state.
 
 #### PostrgeSQL Tables
 - `postgres_table_idx_scan_total` Total number of index scans initiated on this table.
