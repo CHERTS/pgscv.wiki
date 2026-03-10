@@ -36,6 +36,8 @@ YAML settings:
 
 - **throttling_interval**: throttling interval in seconds. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Throttling) Environment variable: `PGSCV_THROTTLING_INTERVAL`. Default disabled. Since version 0.10.0
 
+- **refresh_service_config_interval**: Automatic reload service configuration. [See documentation for more information](https://github.com/cherts/pgscv/wiki/Automatic-reload-service-configuration). Environment variable: `PGSCV_REFRESH_SERVICE_CONFIG_INTERVAL`. Default disabled. Since version 0.15.2
+
 - **services**: dictionary of services to which pgSCV should connect and monitor. Environment variable: see [here](#configuring-connection-settings-using-environment-variables) for details. **If the setting is not specified, the pgSCV service will terminate.** See [example](#yaml-configuration-file-example) for details.
     - **service_type**: type of the service, must be one of `postgres`, `pgbouncer`, `patroni`.
     - **conninfo**: connection string or DSN for connecting to service (only for service_type `postgres`, `pgbouncer`).
