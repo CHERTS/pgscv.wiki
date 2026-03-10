@@ -1,3 +1,5 @@
+Starting with pgSCV version [0.15.2](https://github.com/CHERTS/pgscv/releases/tag/v0.15.2), it has become possible to automatic reload service configuration.
+
 When connecting to PostgreSQL, the PgSCV service checks a database instance parameters (version, extensions, etc).
 
 If these parameters are changed during operation (for example, if the PostgreSQL version is updated), PgSCV will not be able to detect this without restarting, and some collectors may stop collecting data.
