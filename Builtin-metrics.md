@@ -292,7 +292,8 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `node_disk_merged_total` The total number of merged IO requests of each type.
 - `node_disk_time_seconds_all_total` The total number of seconds spent on all requests.
 - `node_disk_time_seconds_total` The total number of seconds spent on all requests of each type.
-- `node_system_storage_info` Labeled information about storage devices present in the system.
+- `node_system_storage_info` Labeled information about storage devices present in the system (DEPRECATED, use node_system_storage_size_bytes).
+- `node_system_storage_size_bytes` Total size of storage device in bytes. (labels: device, rotational, scheduler, virtual, model, ro)
 
 #### Filesystems
 - `node_filesystem_bytes` Number of bytes of filesystem by usage.
