@@ -20,7 +20,7 @@ docker network create example
 docker run -d --rm --name db -ti \
 -e POSTGRES_PASSWORD=secret \
 --network example \
-postgres:14 -c 'shared_preload_libraries=pg_stat_statements'
+postgres:18 -c 'shared_preload_libraries=pg_stat_statements'
 docker exec -ti db psql -U postgres -c 'CREATE EXTENSION pg_stat_statements'
 ```
 
