@@ -208,7 +208,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 
 #### PostgreSQL Subscription Rel
 
-- `postgres_subscription_rel_count` Count tables in replication state.
+- `postgres_subscription_rel_count` Count tables in replication state (labels: datname, subname, state).
 
 #### PostrgeSQL Tables
 - `postgres_table_idx_scan_total` Total number of index scans initiated on this table.
