@@ -29,3 +29,4 @@ Effective version: [v0.15.1](https://github.com/cherts/pgscv/releases/tag/v0.15.
 - [Disabling collectors](https://github.com/cherts/pgscv/wiki/Disabling-collectors)
 - [Configuring collecting metrics from specific databases](https://github.com/cherts/pgscv/wiki/Configuring-collecting-from-specific-databases)
 - [Setting up filters](https://github.com/cherts/pgscv/wiki/Setting-up-filters)
+- [Automatic reload service configuration](https://github.com/cherts/pgscv/wiki/Automatic-reload-service-configuration)
