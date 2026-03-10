@@ -9,3 +9,14 @@ You can also reload the parameters using the `/flush-services-config` endpoint, 
 ```
 curl -sL http://127.0.0.1:9890/flush-services-config
 ```
+
+Complete YAML configuration file example:
+listen_address: 127.0.0.1:9890
+refresh_service_config_interval: 12h
+services:
+  "postgres1":
+    service_type: "postgres"
+    conninfo: "postgres://pgscv:pa$$w0rd@postgres1:5432/db1"
+  "postgres2":
+    service_type: "postgres"
+    conninfo: "postgres://pgscv:pa$$w0rd@postgres2:5432/db2"
