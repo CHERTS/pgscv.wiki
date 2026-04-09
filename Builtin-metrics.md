@@ -121,8 +121,8 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_wal_written_bytes_total` Total amount of WAL written (or received in case of standby) since cluster init, in bytes.
 - `postgres_replication_lag_bytes` Number of bytes standby is behind than primary in each WAL processing phase.
 - `postgres_replication_lag_seconds` Number of seconds standby is behind than primary in each WAL processing phase.
-- `postgres_replication_lag_total_bytes` Number of bytes standby is behind than primary including all phases.
-- `postgres_replication_lag_total_seconds` Number of seconds standby is behind than primary including all phases.
+- `postgres_replication_lag_all_bytes` Number of bytes standby is behind than primary including all phases.
+- `postgres_replication_lag_all_seconds` Number of seconds standby is behind than primary including all phases.
 
 #### PostgreSQL WAL
 - `postgres_wal_records_total` - Total number of WAL records generated (zero in case of standby).
