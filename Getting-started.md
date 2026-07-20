@@ -13,7 +13,7 @@ LATEST_VER=$(curl https://api.github.com/repos/cherts/pgscv/releases/latest 2>/d
 curl -s -L https://github.com/cherts/pgscv/releases/download/v${LATEST_VER}/pgscv_${LATEST_VER}_linux_$(uname -m).tar.gz -o - | tar xzf - -C /usr/sbin pgscv
 ```
 
-3. Create config file where you need to specify credentials for connecting to PostgreSQL.
+3. Create minimal config file where you need to specify credentials for connecting to PostgreSQL.
 ```
 cat << EOF > /etc/pgscv.yaml
 services:
