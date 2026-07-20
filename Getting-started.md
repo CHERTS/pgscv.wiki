@@ -4,12 +4,12 @@ TLDR: download and run pgSCV, scrape metrics with cURL.
 
 1. Go to the server and install required dependencies:
 ```
-apt-get update && apt-get install jq curl
+apt-get update && apt-get install jq curl tar gzip
 ```
 
 2. Go to the server and download and unpack latest archive using cURL utility:
 ```
-LATEST_VER=$(curl https://api.github.com/repos/cherts/pgscv/releases/latest 2>/dev/null | jq -r .tag_name | sed 's/[^0-9.]//g')
+LATEST_VER=$(curl https://api.github.com/repos/cherts/pgscv/releases/latest 2>/dev/null | jq -r .tag_name | sed 's/[^0-9.]//g') && \
 curl -s -L https://github.com/cherts/pgscv/releases/download/v${LATEST_VER}/pgscv_${LATEST_VER}_linux_$(uname -m).tar.gz -o - | tar xzf - -C /usr/sbin pgscv
 ```
 
