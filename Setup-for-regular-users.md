@@ -112,6 +112,7 @@ Create pgSCV default configuration in `/etc/pgscv.yaml` with the credentials cre
 
 ```
 cat << EOF > /etc/pgscv.yaml
+listen_address: 127.0.0.1:9890
 services:
   "postgres:5432":
     service_type: "postgres"
@@ -121,6 +122,8 @@ services:
     conninfo: "postgres://pgscv:SUPERSECRETPASSWORD@127.0.0.1:6432/pgbouncer"
 EOF
 ```
+
+You can view a full example of the configuration file on [this page](https://github.com/cherts/pgscv/blob/release/0.15/deploy/pgscv.yaml).
 
 Change config file owner and set permitions:
 ```
