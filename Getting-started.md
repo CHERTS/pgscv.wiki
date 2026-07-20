@@ -2,11 +2,15 @@
 
 TLDR: download and run pgSCV, scrape metrics with cURL.
 
-1. Go to [releases](https://github.com/cherts/pgscv/releases) page and select latest release, for example [v0.15.2](https://github.com/cherts/pgscv/releases/tag/v0.15.2). Copy url of `.tar.gz` archive from assets section.
-
-2. Go to the server and download and unpack archive using cURL utility.
+1. Go to the server and install required dependencies:
 ```
-curl -s -L https://github.com/cherts/pgscv/releases/download/v0.15.2/pgscv_0.15.2_linux_$(uname -m).tar.gz -o - | tar xzf - -C /usr/sbin pgscv
+apt-get update && apt-get install jq curl
+```
+
+2. Go to the server and download and unpack latest archive using cURL utility:
+```
+LATEST_VER=$(curl https://api.github.com/repos/cherts/pgscv/releases/latest 2>/dev/null | jq -r .tag_name | sed 's/[^0-9.]//g')
+curl -s -L https://github.com/cherts/pgscv/releases/download/v${LATEST_VER}/pgscv_${LATEST_VER}_linux_$(uname -m).tar.gz -o - | tar xzf - -C /usr/sbin pgscv
 ```
 
 3. Create config file where you need to specify credentials for connecting to PostgreSQL.
