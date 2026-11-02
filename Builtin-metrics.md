@@ -205,6 +205,7 @@ Basically, the same list could be requested from pgSCV `/metrics` endpoint.
 - `postgres_stat_subscription_received_lsn` Last write-ahead log location received.
 - `postgres_stat_subscription_reported_lsn` Last write-ahead log location reported to origin WAL sender.
 - `postgres_stat_subscription_confl_count` Number of times an additional conflict error occurred (only PostgreSQL v18+).
+- `postgres_stat_subscription_pid` Process ID of the subscription worker.
 
 #### PostgreSQL Subscription Rel
 
